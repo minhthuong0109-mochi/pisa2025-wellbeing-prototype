@@ -1,0 +1,14 @@
+axis,group,n_students,n_schools,n_positive,support_ok,flag
+gender,Female,3689,193,225,True,OK
+gender,Male,3528,195,236,True,OK
+region,70401,1259,37,79,True,OK
+region,70402,2129,58,113,True,OK
+region,70403,983,29,64,True,OK
+region,70404,1739,43,120,True,OK
+region,70405,1107,28,85,True,OK
+escs,ESCS_MISSING,148,84,15,False,FLAG_UNSTABLE
+escs,Q1,1344,172,90,True,OK
+escs,Q2,1411,176,79,True,OK
+escs,Q3,1423,182,84,True,OK
+escs,Q4,1464,184,84,True,OK
+escs,Q5,1427,171,109,True,OK

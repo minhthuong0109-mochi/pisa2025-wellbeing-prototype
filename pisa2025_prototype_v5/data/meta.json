@@ -1,0 +1,113 @@
+{
+  "built_at": "2026-12-20T05:06:19",
+  "primary_model": "RF Set B",
+  "n_students": 7217,
+  "n_schools": 195,
+  "n_positive": 461,
+  "budgets": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "repeats": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "n_folds": 25,
+  "tie_seed": "PISA2025_VNM_TIE_v1",
+  "escs_cutpoints": [
+    -1.9975623718439752,
+    -1.400440306750302,
+    -0.7995365891776703,
+    0.11321590963701678
+  ],
+  "anonymised": true,
+  "aggregation": "phân bổ theo fold; metric gộp theo repeat rồi trung bình 5 repeat",
+  "hard_checks": [
+    {
+      "check": "prediction phủ đủ học sinh x repeat",
+      "status": "PASS",
+      "detail": "36,085 dòng / 7,217 học sinh x 5 repeat"
+    },
+    {
+      "check": "mọi học sinh đều có nhãn nhóm",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "đủ 25 fold",
+      "status": "PASS",
+      "detail": "25 fold"
+    },
+    {
+      "check": "overall recall khớp 20_table6A",
+      "status": "PASS",
+      "detail": "max_abs_diff=1.110e-16 trên 8 dòng"
+    },
+    {
+      "check": "negative control — overall recall",
+      "status": "PASS",
+      "detail": "-> 1.000e-02"
+    },
+    {
+      "check": "regional recall gap khớp 20_table6A",
+      "status": "PASS",
+      "detail": "max_abs_diff=5.551e-17 trên 8 dòng"
+    },
+    {
+      "check": "negative control — recall gap",
+      "status": "PASS",
+      "detail": "-> 1.000e-02"
+    },
+    {
+      "check": "recall theo nhóm khớp 20_table5A",
+      "status": "PASS",
+      "detail": "max_abs_diff=1.110e-16 trên 52 dòng"
+    },
+    {
+      "check": "negative control — recall theo nhóm",
+      "status": "PASS",
+      "detail": "-> 1.000e-02"
+    },
+    {
+      "check": "chênh lệch Regional-Global khớp 19_tradeoff",
+      "status": "PASS",
+      "detail": "max_abs_diff=9.021e-17 trên 12 dòng"
+    },
+    {
+      "check": "negative control — chênh lệch",
+      "status": "PASS",
+      "detail": "-> 1.000e-02"
+    },
+    {
+      "check": "ranks phủ đúng mỗi học sinh một lần trong mỗi repeat",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "tính cộng SHAP còn đúng sau khi trung bình",
+      "status": "PASS",
+      "detail": "sai số lớn nhất 2.66e-15"
+    },
+    {
+      "check": "negative control — tính cộng SHAP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "không tệp nào còn mã định danh gốc",
+      "status": "PASS",
+      "detail": "các tệp dính: []"
+    },
+    {
+      "check": "negative control — dò mã gốc",
+      "status": "PASS",
+      "detail": "hàm dò bắt được bảng cố tình chứa CNTSTUID"
+    }
+  ],
+  "warnings": []
+}
