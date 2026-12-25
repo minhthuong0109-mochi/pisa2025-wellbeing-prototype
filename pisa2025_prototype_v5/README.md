@@ -3,6 +3,8 @@
 App này đi kèm đề án tốt nghiệp sử dụng dữ liệu PISA 2025 Việt Nam. App cho xem thử: nếu chỉ gặp được một số lượng học sinh nhất định, nên gặp những em nào trước.
 
 Kết quả đã được tính sẵn trong đề án. App chỉ đọc và hiển thị lại, không chạy lại mô hình.
+**Xem app trực tiếp, không cần cài đặt:** https://pisa2025-wellbeing.streamlit.app/
+*(Nếu app đang tạm nghỉ, bấm nút đánh thức trên màn hình và đợi một chút.)*
 
 ## Cách chạy
 
